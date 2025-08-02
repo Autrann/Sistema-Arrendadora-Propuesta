@@ -482,8 +482,13 @@ export default function LeasingSystem() {
       <header className="bg-white shadow-sm border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center py-4">
-            <h1 className="text-2xl font-bold text-gray-900">Sistema para Arrendadora</h1>
-            <div className="text-sm text-gray-500">Panel de Administración</div>
+            <div>
+              <h1 className="text-2xl font-bold text-gray-900">Sistema para Arrendadora</h1>
+              <div className="text-sm text-gray-500">Panel de Administración</div>
+              <div className="mt-2 px-3 py-2 bg-yellow-100 text-yellow-800 rounded text-xs font-semibold">
+              Este es un sistema sin datos reales, para hacer una propuesta visible.
+              </div>
+            </div>
           </div>
         </div>
       </header>
